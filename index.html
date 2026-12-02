@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>01 · Kopi Senja — Beranda</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="phone-frame">
+      <header class="brand-header">
+        <h1>Kopi Senja</h1>
+        <p class="tagline">Kopi enak, teman jeda.</p>
+
+        <div class="pickup-card" aria-label="Lokasi ambil di kedai">
+          <div class="pickup-info">
+            <span class="eyebrow">AMBIL DI KEDAI</span>
+            <strong id="nama-cabang" class="pickup-store">Kopi Senja · Cabang Melati</strong>
+          </div>
+          <button
+            id="tombol-ubah-cabang"
+            class="link-btn"
+            type="button"
+            aria-label="Ubah cabang kedai"
+          >
+            Ubah
+          </button>
+        </div>
+        <p id="status-cabang" class="sr-only" role="status"></p>
+      </header>
+
+      <main class="content">
+        <section class="promo-banner" aria-labelledby="judul-promo">
+          <span class="eyebrow">JEDA SORE, KOPI DULU</span>
+          <h2 id="judul-promo">Senja lebih hangat dengan kopi favorit.</h2>
+          <p class="promo-desc">Dibuat segar untuk menemani harimu.</p>
+          <a id="tombol-jelajahi" class="btn-dark" href="#menu">Jelajahi menu</a>
+        </section>
+
+        <section id="menu" class="menu-section" aria-labelledby="judul-favorit">
+          <div class="section-head">
+            <h2 id="judul-favorit">Favorit di Kopi Senja</h2>
+            <a id="link-lihat-semua" class="section-link" href="#menu">Lihat semua</a>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <div class="photo-placeholder" role="img" aria-label="Foto Kopi Susu Senja">
+                <span>FOTO KOPI</span>
+              </div>
+              <h3 class="product-title">Kopi Susu Senja</h3>
+              <p class="product-desc">Manis, lembut, creamy</p>
+              <div class="product-footer">
+                <span class="price">Rp24.000</span>
+                <button
+                  type="button"
+                  class="add-btn"
+                  data-nama="Kopi Susu Senja"
+                  data-harga="24000"
+                  aria-label="Tambah Kopi Susu Senja ke keranjang"
+                >
+                  +
+                </button>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <div class="photo-placeholder" role="img" aria-label="Foto Americano">
+                <span>FOTO KOPI</span>
+              </div>
+              <h3 class="product-title">Americano</h3>
+              <p class="product-desc">Klasik dan berkarakter</p>
+              <div class="product-footer">
+                <span class="price">Rp20.000</span>
+                <button
+                  type="button"
+                  class="add-btn"
+                  data-nama="Americano"
+                  data-harga="20000"
+                  aria-label="Tambah Americano ke keranjang"
+                >
+                  +
+                </button>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="store-info" aria-labelledby="judul-info-kedai">
+          <h2 id="judul-info-kedai">Tempat singgah sebelum pulang.</h2>
+          <p>Buka setiap hari · 08.00–22.00</p>
+          <p>Jl. Melati No. 12</p>
+        </section>
+
+        <p id="status-keranjang" class="cart-feedback" role="status"></p>
+      </main>
+
+      <nav class="bottom-nav" aria-label="Navigasi utama">
+        <button
+          type="button"
+          class="nav-tab is-active"
+          data-tab="beranda"
+          aria-current="page"
+        >
+          Beranda
+        </button>
+        <button
+          type="button"
+          class="nav-tab"
+          data-tab="menu"
+          aria-current="false"
+        >
+          Menu
+        </button>
+        <button
+          type="button"
+          class="nav-tab"
+          data-tab="keranjang"
+          aria-current="false"
+        >
+          Keranjang (<span id="jumlah-item">0</span>)
+        </button>
+      </nav>
+
+      <div class="home-indicator" aria-hidden="true"><span></span></div>
+    </div>
+  </body>
+</html>
